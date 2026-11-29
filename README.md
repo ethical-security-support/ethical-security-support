@@ -36,7 +36,7 @@ Welcome to my GitHub profile! I am passionate about cybersecurity, finding vulne
 ### 📫 Connect With Me
 - 🐙 **GitHub:** [ethical tool](https://github.com/ethical-tool)
 - 📧 **Email:** kiracyberlast@gmail.com
-- 🅾 **Instagram:** [ethical tool](https://www.instagram.com/kira_cyber_last)
+- 🅾 **Instagram:** [ethical tool](https://www.instagram.com/ethicalsecuritytoolsupport)
 
 ---
 <div align="center">
