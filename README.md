@@ -16,15 +16,6 @@ Welcome to my GitHub profile! I am passionate about cybersecurity, finding vulne
 
 ---
 
-### 🛡️ Security & Pentesting Tools
-- **Web & AppSec:** Burp Suite Pro, OWASP ZAP, Gobuster, FFUF, SQLmap, Nikto, Dirsearch
-- **Network & Recon:** Nmap, Wireshark, Netcat, Responder, Bettercap, Aircrack-ng
-- **Exploitation & AD:** Metasploit, BloodHound, Mimikatz, Impacket, CrackMapExec, Hydra, Hashcat, John the Ripper
-- **Vulnerability & SIEM:** Nessus, Splunk, Wazuh, Ghidra, Autopsy
-
-
----
-
 
 ### 🛡️ Core Principles
 * **Responsible Disclosure:** Committed to reporting vulnerabilities ethically to help patch and secure systems.
