@@ -9,25 +9,25 @@
 <title>Ethical Security | Ethical Hacker &amp; Security Researcher — Red Team Operations</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500;1,600;1,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 <style>
 :root{
-  --bg:#faf9f7;
-  --bg-2:#f4f1ec;
+  --bg:#ffffff;
+  --bg-2:#f6f6f4;
   --panel:#ffffff;
-  --panel-2:#f7f4f0;
-  --ink:#1c1917;
-  --ink-soft:#3d3833;
-  --mut:#57504a;
-  --dim:#6f6861;
-  --line:#ddd6cd;
-  --line-soft:#eae5dd;
+  --panel-2:#fafafa;
+  --ink:#17171a;
+  --ink-soft:#26262b;
+  --mut:#4b4b52;
+  --dim:#6d6d75;
+  --line:#e5e2dc;
+  --line-soft:#eeece7;
   --red:#b02227;
   --red-dark:#8c1a1f;
   --red-dim:rgba(176,34,39,.07);
-  --black:#141110;
-  --disp:'Playfair Display', 'Georgia', serif;
-  --body:'Archivo', 'Segoe UI', system-ui, sans-serif;
+  --black:#17171a;
+  --disp:'Montserrat', 'Segoe UI', system-ui, sans-serif;
+  --body:'Montserrat', 'Segoe UI', system-ui, sans-serif;
   --mono:'IBM Plex Mono', ui-monospace, 'Courier New', monospace;
   --r-lg:14px;
   --r-md:10px;
@@ -44,22 +44,22 @@ button{font-family:inherit;cursor:pointer}
 main,footer,header{position:relative;z-index:1}
 .grid-bg{display:none}
 
-/* ============ top bar (intentional black) ============ */
-.topbar{background:var(--black);font-family:var(--mono);font-size:.7rem;color:#cdc5bd;letter-spacing:.6px;position:relative;z-index:1}
+/* ============ top bar ============ */
+.topbar{background:var(--bg-2);border-bottom:1px solid var(--line-soft);font-family:var(--mono);font-size:.7rem;color:var(--mut);letter-spacing:.6px;position:relative;z-index:1}
 .topbar .wrap{display:flex;justify-content:space-between;gap:14px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
-.topbar .live{display:inline-flex;align-items:center;gap:8px;color:#efe9e3}
+.topbar .live{display:inline-flex;align-items:center;gap:8px;color:var(--ink);font-weight:600}
 .dot{width:7px;height:7px;border-radius:50%;background:#e5484d;animation:pulse 2.2s infinite;flex-shrink:0}
 @keyframes pulse{50%{opacity:.35}}
 
 /* ============ nav ============ */
-nav{position:sticky;top:0;z-index:100;background:rgba(250,249,247,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .nav-in{display:flex;align-items:center;gap:20px;padding-top:11px;padding-bottom:11px}
 .wordmark{display:flex;align-items:center;gap:12px;min-height:44px}
 .wordmark img{width:42px;height:42px;border-radius:9px;object-fit:cover;background:#000}
-.wordmark .wm-name{font-family:var(--disp);font-weight:600;font-size:1.18rem;letter-spacing:.2px;line-height:1.1;color:var(--ink)}
+.wordmark .wm-name{font-family:var(--disp);font-weight:700;font-size:1.12rem;letter-spacing:.2px;line-height:1.1;color:var(--ink)}
 .wordmark .wm-sub{font-family:var(--mono);font-size:.6rem;color:var(--red);letter-spacing:2.2px}
 .nav-links{display:flex;gap:2px;margin-left:auto;align-items:center;flex-wrap:wrap}
-.nav-links a{font-family:var(--mono);font-size:.78rem;color:var(--mut);padding:9px 12px;border-radius:6px;min-height:40px;display:inline-flex;align-items:center;transition:color .2s,background .2s;position:relative}
+.nav-links a{font-family:var(--mono);font-size:.78rem;color:var(--mut);padding:9px 12px;border-radius:6px;min-height:44px;display:inline-flex;align-items:center;transition:color .2s,background .2s;position:relative}
 .nav-links a:hover{color:var(--ink);background:var(--bg-2)}
 .nav-links a.act{color:var(--red)}
 .nav-links a.gh-btn{border:1px solid var(--ink);color:var(--ink);margin-left:10px;font-weight:600;padding:8px 16px}
@@ -67,7 +67,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(250,249,247,.94);backdrop-
 #burger{display:none;margin-left:auto;background:var(--panel);border:1px solid var(--line);color:var(--ink);width:44px;height:44px;border-radius:8px;font-size:1.05rem}
 @media (max-width:920px){
   #burger{display:block}
-  .nav-links{display:none;position:absolute;top:100%;left:12px;right:12px;flex-direction:column;align-items:stretch;background:#fff;border:1px solid var(--line);border-radius:var(--r-md);padding:10px;box-shadow:0 18px 44px rgba(28,25,23,.14)}
+  .nav-links{display:none;position:absolute;top:100%;left:12px;right:12px;flex-direction:column;align-items:stretch;background:#fff;border:1px solid var(--line);border-radius:var(--r-md);padding:10px;box-shadow:0 18px 44px rgba(23,23,26,.12)}
   .nav-links.open{display:flex}
   .nav-links a{padding:12px 14px;font-size:.9rem}
   .nav-links a.gh-btn{margin-left:0;margin-top:6px;justify-content:center}
@@ -79,9 +79,9 @@ nav{position:sticky;top:0;z-index:100;background:rgba(250,249,247,.94);backdrop-
 .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(34px,5vw,72px);align-items:center}
 .status-pill{display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:.7rem;letter-spacing:1.4px;color:var(--red);border:1px solid rgba(176,34,39,.45);background:var(--red-dim);border-radius:99px;padding:8px 15px;margin-bottom:26px}
 .status-pill .dot{background:var(--red)}
-h1{font-family:var(--disp);font-weight:600;line-height:1.04;letter-spacing:0;font-size:clamp(2.9rem,8vw,5.4rem);color:var(--ink)}
-h1 .outline{font-style:italic;font-weight:500}
-h1 .redx{color:var(--red);font-style:italic;font-weight:500}
+h1{font-family:var(--disp);font-weight:800;line-height:1.04;letter-spacing:-.5px;font-size:clamp(2.7rem,7.6vw,5.1rem);color:var(--ink)}
+h1 .outline{font-style:italic;font-weight:600}
+h1 .redx{color:var(--red);font-style:italic;font-weight:600}
 .hero-alias{font-family:var(--mono);font-size:clamp(.85rem,2vw,1rem);color:var(--mut);margin-top:22px}
 .hero-alias b{color:var(--ink)}
 .role-line{font-family:var(--mono);font-size:clamp(1rem,2.6vw,1.25rem);margin-top:12px;color:var(--ink);min-height:1.6em}
@@ -100,12 +100,12 @@ h1 .redx{color:var(--red);font-style:italic;font-weight:500}
 
 .portrait{position:relative;justify-self:center;width:min(100%,380px)}
 .portrait::before{content:"";position:absolute;inset:0;transform:translate(14px,14px);border:1px solid var(--red);border-radius:var(--r-lg);z-index:0}
-.portrait figure{position:relative;z-index:1;border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line);background:#f4f4f0}
+.portrait figure{position:relative;z-index:1;border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line);background:var(--bg-2);box-shadow:0 18px 44px rgba(23,23,26,.08)}
 .portrait img,.portrait video{width:100%;aspect-ratio:1;object-fit:cover}
-.portrait video{display:block;background:#f4f4f0}
+.portrait video{display:block;background:var(--bg-2)}
 .live-badge{position:absolute;top:14px;left:14px;z-index:3;display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.66rem;font-weight:600;letter-spacing:1.6px;background:rgba(15,12,10,.88);color:#ff8f93;border:1px solid rgba(255,255,255,.25);padding:8px 13px;border-radius:99px}
 .live-badge .live-dot{width:8px;height:8px;border-radius:50%;background:#ff4545;animation:pulse 1.4s infinite}
-.gif-bubble{position:absolute;z-index:3;left:-20px;bottom:118px;width:92px;height:92px;border-radius:50%;overflow:hidden;border:3px solid #fff;box-shadow:0 10px 28px rgba(28,25,23,.22);background:#f4f4f0}
+.gif-bubble{position:absolute;z-index:3;left:-20px;bottom:118px;width:92px;height:92px;border-radius:50%;overflow:hidden;border:3px solid #fff;box-shadow:0 10px 28px rgba(23,23,26,.18);background:var(--bg-2)}
 .gif-bubble img{width:100%;height:100%;object-fit:cover;aspect-ratio:auto}
 @media (max-width:920px){.gif-bubble{left:-8px;width:78px;height:78px;bottom:104px}}
 .portrait figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 18px 14px;background:linear-gradient(transparent,rgba(12,8,6,.92));display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
@@ -131,7 +131,7 @@ h1 .redx{color:var(--red);font-style:italic;font-weight:500}
 .stats{margin-top:clamp(44px,6vw,68px);display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;background:#fff}
 .stat{padding:24px 20px;text-align:left;border-left:1px solid var(--line-soft)}
 .stat:first-child{border-left:0}
-.stat .n{font-family:var(--disp);font-weight:600;font-size:clamp(1.9rem,4vw,2.6rem);color:var(--ink);line-height:1}
+.stat .n{font-family:var(--disp);font-weight:700;font-size:clamp(1.9rem,4vw,2.6rem);color:var(--ink);line-height:1}
 .stat .n i{font-style:normal;color:var(--red)}
 .stat .l{font-family:var(--mono);font-size:.64rem;color:var(--dim);letter-spacing:1.6px;text-transform:uppercase;margin-top:9px}
 @media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(3){border-left:0}.stat{border-top:1px solid var(--line-soft)}.stat:nth-child(-n+2){border-top:0}}
@@ -139,7 +139,7 @@ h1 .redx{color:var(--red);font-style:italic;font-weight:500}
 /* marquee */
 .marquee{border-bottom:1px solid var(--line);background:#fff;overflow:hidden;padding:13px 0}
 .mq-track{display:flex;width:max-content;animation:mq 36s linear infinite}
-.mq-track span{font-family:var(--disp);font-style:italic;font-size:1.05rem;color:var(--ink-soft);padding:0 22px;white-space:nowrap}
+.mq-track span{font-family:var(--disp);font-style:italic;font-weight:600;font-size:1rem;color:var(--ink-soft);padding:0 22px;white-space:nowrap}
 .mq-track span::after{content:"✦";margin-left:44px;font-size:.75rem;color:var(--red);font-style:normal}
 @keyframes mq{to{transform:translateX(-50%)}}
 .marquee:hover .mq-track{animation-play-state:paused}
@@ -150,7 +150,7 @@ h1 .redx{color:var(--red);font-style:italic;font-weight:500}
 .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:clamp(32px,5vw,50px);flex-wrap:wrap}
 .sec-kicker{font-family:var(--mono);font-size:.72rem;color:var(--red);letter-spacing:2.5px;margin-bottom:12px;display:flex;align-items:center;gap:10px}
 .sec-kicker::before{content:"";width:30px;height:1px;background:var(--red)}
-h2{font-family:var(--disp);font-weight:600;font-size:clamp(1.9rem,4.6vw,2.9rem);line-height:1.08;color:var(--ink)}
+h2{font-family:var(--disp);font-weight:700;font-size:clamp(1.85rem,4.4vw,2.8rem);line-height:1.1;letter-spacing:-.3px;color:var(--ink)}
 .sec-note{font-family:var(--mono);font-size:.75rem;color:var(--dim);max-width:300px;text-align:right}
 @media (max-width:640px){.sec-note{text-align:left}}
 
@@ -164,10 +164,10 @@ h2{font-family:var(--disp);font-weight:600;font-size:clamp(1.9rem,4.6vw,2.9rem);
 .focus-list .fi{font-family:var(--mono);color:var(--red);font-size:.78rem;font-weight:600}
 .focus-list .ft b{display:block;font-size:.98rem;color:var(--ink)}
 .focus-list .ft span{color:var(--mut);font-size:.86rem}
-.id-card{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:28px;position:sticky;top:96px}
+.id-card{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:28px;position:sticky;top:96px;box-shadow:0 10px 30px rgba(23,23,26,.05)}
 .id-card .ic-head{display:flex;gap:16px;align-items:center;padding-bottom:20px;border-bottom:1px dashed var(--line)}
 .id-card .ic-head img{width:64px;height:64px;border-radius:12px;object-fit:cover;border:1px solid var(--line)}
-.id-card .ic-head .nm{font-family:var(--disp);font-weight:600;font-size:1.2rem;line-height:1.15;color:var(--ink)}
+.id-card .ic-head .nm{font-family:var(--disp);font-weight:700;font-size:1.15rem;line-height:1.15;color:var(--ink)}
 .id-card .ic-head .rl{font-family:var(--mono);font-size:.66rem;color:var(--red);letter-spacing:1.6px;margin-top:5px}
 .ic-rows{font-family:var(--mono);font-size:.8rem}
 .ic-rows .row{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid var(--line-soft)}
@@ -179,7 +179,7 @@ h2{font-family:var(--disp);font-weight:600;font-size:clamp(1.9rem,4.6vw,2.9rem);
 
 /* arsenal */
 .filter-bar{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:28px}
-.fbtn{font-family:var(--mono);font-size:.78rem;padding:10px 18px;min-height:42px;border-radius:99px;border:1px solid var(--line);background:#fff;color:var(--mut);transition:.2s}
+.fbtn{font-family:var(--mono);font-size:.78rem;padding:10px 18px;min-height:44px;border-radius:99px;border:1px solid var(--line);background:#fff;color:var(--mut);transition:.2s}
 .fbtn:hover{color:var(--ink);border-color:var(--dim)}
 .fbtn.on{background:var(--red);color:#fff;border-color:var(--red);font-weight:600}
 .ars-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
@@ -188,7 +188,7 @@ h2{font-family:var(--disp);font-weight:600;font-size:clamp(1.9rem,4.6vw,2.9rem);
 .acard.hide{display:none}
 .acard .a-top{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin-bottom:8px}
 .acard h3{font-size:1.08rem;font-weight:700;letter-spacing:.2px;color:var(--ink)}
-.acard .a-num{font-family:var(--disp);font-style:italic;color:transparent;-webkit-text-stroke:1.1px #c6bcb0;font-size:1.5rem;line-height:1}
+.acard .a-num{font-family:var(--disp);font-style:italic;font-weight:700;color:transparent;-webkit-text-stroke:1.1px #cfccc4;font-size:1.5rem;line-height:1}
 .acard .a-desc{color:var(--mut);font-size:.88rem;margin-bottom:20px}
 .tool-tags{display:flex;flex-wrap:wrap;gap:8px}
 .tool-tags span{font-family:var(--mono);font-size:.72rem;color:var(--ink);background:var(--panel-2);border:1px solid var(--line-soft);padding:6px 11px;border-radius:7px}
@@ -200,7 +200,7 @@ h2{font-family:var(--disp);font-weight:600;font-size:clamp(1.9rem,4.6vw,2.9rem);
 .prow{display:grid;grid-template-columns:64px 1fr auto;gap:20px;align-items:center;padding:24px 10px;border-bottom:1px solid var(--line);transition:background .2s;position:relative}
 .prow:hover{background:#fff}
 .prow.hide{display:none}
-.prow .p-num{font-family:var(--disp);font-style:italic;font-size:1.5rem;color:transparent;-webkit-text-stroke:1.1px #c6bcb0}
+.prow .p-num{font-family:var(--disp);font-style:italic;font-weight:700;font-size:1.5rem;color:transparent;-webkit-text-stroke:1.1px #cfccc4}
 .prow:hover .p-num{-webkit-text-stroke:1.1px var(--red)}
 .prow .p-main h3{font-size:1.12rem;font-weight:700;display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:var(--ink);transition:color .2s}
 .prow:hover .p-main h3{color:var(--red)}
@@ -227,7 +227,7 @@ h2{font-family:var(--disp);font-weight:600;font-size:clamp(1.9rem,4.6vw,2.9rem);
 .sync-bar .s-txt{font-family:var(--mono);font-size:.76rem;color:var(--ink);letter-spacing:.4px}
 .sync-bar .s-txt b{color:var(--red)}
 .sync-bar .s-sub{font-family:var(--mono);font-size:.68rem;color:var(--mut);width:100%}
-.sync-btn{margin-left:auto;font-family:var(--mono);font-size:.74rem;font-weight:600;background:var(--red);color:#fff;border:1px solid var(--red);padding:9px 16px;min-height:40px;border-radius:7px;transition:.2s}
+.sync-btn{margin-left:auto;font-family:var(--mono);font-size:.74rem;font-weight:600;background:var(--red);color:#fff;border:1px solid var(--red);padding:9px 16px;min-height:44px;border-radius:7px;transition:.2s}
 .sync-btn:hover{background:var(--red-dark)}
 .sync-btn:disabled{opacity:.55;cursor:wait}
 .new-badge{font-family:var(--mono);font-size:.6rem;font-weight:700;letter-spacing:1.4px;background:var(--red);color:#fff;padding:4px 9px;border-radius:5px}
@@ -249,7 +249,7 @@ h2{font-family:var(--disp);font-weight:600;font-size:clamp(1.9rem,4.6vw,2.9rem);
 @media (max-width:900px){.pri-list{grid-template-columns:1fr}}
 
 /* terminal (intentional black element) */
-.term{background:#100d0b;border:1px solid #2c2724;border-radius:var(--r-lg);overflow:hidden;box-shadow:0 24px 60px rgba(28,25,23,.18)}
+.term{background:#100d0b;border:1px solid #2c2724;border-radius:var(--r-lg);overflow:hidden;box-shadow:0 24px 60px rgba(23,23,26,.16)}
 .term-bar{display:flex;align-items:center;gap:8px;padding:13px 18px;border-bottom:1px solid #2c2724;background:#1a1613}
 .term-bar i{width:12px;height:12px;border-radius:50%;background:#453c36;display:block}
 .term-bar i:first-child{background:#e5484d}
@@ -262,40 +262,48 @@ h2{font-family:var(--disp);font-weight:600;font-size:clamp(1.9rem,4.6vw,2.9rem);
 .term-body .cmd-echo::before{content:"ethical@kali:~$ ";color:#ff8f93;font-weight:600}
 .term-input-row{display:flex;align-items:center;gap:10px;border-top:1px solid #2c2724;padding:13px clamp(16px,3vw,28px);background:#1a1613}
 .term-input-row .ps{font-family:var(--mono);font-size:.85rem;color:#ff8f93;font-weight:600;white-space:nowrap}
-.term-input-row input{flex:1;background:transparent;border:0;color:#ffffff;font-family:var(--mono);font-size:.9rem;min-height:40px;outline:none;min-width:0}
+.term-input-row input{flex:1;background:transparent;border:0;color:#ffffff;font-family:var(--mono);font-size:.9rem;min-height:44px;outline:none;min-width:0}
 .term-input-row input::placeholder{color:#8d8378}
 .term-hints{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
-.term-hints button{font-family:var(--mono);font-size:.72rem;background:#fff;border:1px solid var(--line);color:var(--mut);padding:9px 14px;min-height:40px;border-radius:7px;transition:.2s}
+.term-hints button{font-family:var(--mono);font-size:.72rem;background:#fff;border:1px solid var(--line);color:var(--mut);padding:9px 14px;min-height:44px;border-radius:7px;transition:.2s}
 .term-hints button:hover{color:var(--red);border-color:rgba(176,34,39,.5)}
 
 /* internship */
-.intern-card{position:relative;border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(30px,5vw,50px);background:#fff;overflow:hidden}
+.intern-card{position:relative;border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(30px,5vw,50px);background:#fff;overflow:hidden;box-shadow:0 14px 38px rgba(23,23,26,.06)}
 .intern-card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--red)}
 .intern-card::after{content:"INTERNSHIP";position:absolute;right:-6px;bottom:-26px;font-family:var(--disp);font-style:italic;font-size:clamp(4rem,12vw,7.5rem);color:rgba(176,34,39,.05);line-height:1;pointer-events:none}
 .intern-badge{display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:.68rem;font-weight:600;letter-spacing:1.6px;color:var(--red);border:1px solid rgba(176,34,39,.45);background:var(--red-dim);border-radius:99px;padding:8px 15px;margin-bottom:20px}
 .intern-badge .dot{background:var(--red)}
-.intern-card h3{font-family:var(--disp);font-weight:600;font-size:clamp(1.7rem,4.4vw,2.6rem);line-height:1.12;max-width:720px;color:var(--ink)}
-.intern-card h3 .redx{color:var(--red);font-style:italic;font-weight:500}
+.intern-card h3{font-family:var(--disp);font-weight:700;font-size:clamp(1.65rem,4.2vw,2.5rem);line-height:1.14;letter-spacing:-.3px;max-width:720px;color:var(--ink)}
+.intern-card h3 .redx{color:var(--red);font-style:italic;font-weight:600}
 .intern-card>p{color:var(--mut);max-width:680px;margin-top:16px;font-size:1rem;position:relative;z-index:1}
 .intern-card>p b{color:var(--ink)}
 .intern-meta{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:28px;position:relative;z-index:1}
 .intern-meta .im{border:1px solid var(--line-soft);border-radius:var(--r-md);background:var(--panel-2);padding:17px 15px}
-.intern-meta .im .iv{font-family:var(--disp);font-weight:600;font-size:1.2rem;color:var(--ink);line-height:1.1}
+.intern-meta .im .iv{font-family:var(--disp);font-weight:700;font-size:1.15rem;color:var(--ink);line-height:1.15}
 .intern-meta .im .iv.redx{color:var(--red)}
 .intern-meta .im .il{font-family:var(--mono);font-size:.62rem;color:var(--dim);letter-spacing:1.5px;text-transform:uppercase;margin-top:8px}
 .intern-topics{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px;position:relative;z-index:1}
+.intern-shifts{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:13px;position:relative;z-index:1}
+.intern-shifts .sh{border:1px solid var(--line-soft);border-radius:var(--r-md);background:#fff;padding:15px}
+.intern-shifts .sh .sn{font-family:var(--mono);font-size:.62rem;font-weight:600;color:var(--red);letter-spacing:1.6px;text-transform:uppercase}
+.intern-shifts .sh .st{font-family:var(--disp);font-weight:700;font-size:.98rem;color:var(--ink);margin-top:6px;line-height:1.25}
+.intern-shifts .sh .sd{font-family:var(--mono);font-size:.68rem;color:var(--dim);margin-top:5px}
+.intern-note{margin-top:20px;font-size:.92rem;color:var(--mut);position:relative;z-index:1;max-width:720px}
+.intern-note b{color:var(--ink)}
+@media (max-width:760px){.intern-shifts{grid-template-columns:repeat(2,1fr)}}
 .intern-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;position:relative;z-index:1}
 @media (max-width:760px){.intern-meta{grid-template-columns:repeat(2,1fr)}}
 
 /* contact */
-.contact-box{background:#fff;border:1px solid var(--line);border-top:3px solid var(--red);border-radius:var(--r-lg);padding:clamp(32px,6vw,56px);position:relative;overflow:hidden}
+.contact-box{background:#fff;border:1px solid var(--line);border-top:3px solid var(--red);border-radius:var(--r-lg);padding:clamp(32px,6vw,56px);position:relative;overflow:hidden;box-shadow:0 14px 38px rgba(23,23,26,.06)}
 .contact-box::after{content:"Contact";position:absolute;right:6px;bottom:-30px;font-family:var(--disp);font-style:italic;font-size:clamp(5rem,15vw,9rem);color:rgba(176,34,39,.05);line-height:1;pointer-events:none}
 .contact-box h2{color:var(--ink)}
 .contact-box .ck{font-family:var(--mono);font-size:.72rem;color:var(--red);letter-spacing:2.5px;margin-bottom:14px;display:flex;align-items:center;gap:10px}
 .contact-box .ck::before{content:"";width:30px;height:1px;background:var(--red)}
 .contact-box p{max-width:560px;font-size:1.02rem;color:var(--mut);margin-top:14px}
 .email-row{display:flex;gap:12px;align-items:stretch;margin-top:28px;flex-wrap:wrap;position:relative;z-index:1}
-.email-chip{font-family:var(--mono);font-weight:600;font-size:clamp(.9rem,2.4vw,1.05rem);background:var(--black);color:#f3ede6;padding:13px 20px;border-radius:8px;display:inline-flex;align-items:center;word-break:break-all}
+.email-chip{font-family:var(--mono);font-weight:600;font-size:clamp(.88rem,2.4vw,1.02rem);background:var(--bg-2);border:1px solid var(--line);color:var(--ink);padding:13px 20px;border-radius:8px;display:inline-flex;align-items:center;word-break:break-all}
 .copy-btn{font-family:var(--mono);font-size:.82rem;font-weight:600;background:#fff;color:var(--ink);border:1px solid var(--ink);padding:11px 20px;border-radius:8px;min-height:44px;transition:.2s}
 .copy-btn:hover{background:var(--black);color:#fff}
 .mail-btn{font-family:var(--mono);font-size:.82rem;font-weight:600;background:var(--red);color:#fff;border:1px solid var(--red);padding:11px 20px;border-radius:8px;min-height:44px;display:inline-flex;align-items:center;transition:.2s}
@@ -316,11 +324,11 @@ h2{font-family:var(--disp);font-weight:600;font-size:clamp(1.9rem,4.6vw,2.9rem);
 footer{border-top:1px solid var(--line);padding:50px 0 30px;margin-top:16px;background:#fff}
 .foot-logo{display:flex;justify-content:center;margin-bottom:22px}
 .foot-logo img{width:58px;height:58px;border-radius:13px;object-fit:cover;background:#000}
-.foot-big{font-family:var(--disp);font-weight:600;font-size:clamp(2.4rem,8.5vw,5.4rem);line-height:1;color:transparent;-webkit-text-stroke:1.1px rgba(28,25,23,.3);text-align:center;user-select:none}
-.foot-big .fill{color:var(--red);-webkit-text-stroke:0;font-style:italic;font-weight:500}
+.foot-big{font-family:var(--disp);font-weight:800;font-size:clamp(2.3rem,8.2vw,5.2rem);line-height:1;letter-spacing:-.5px;color:transparent;-webkit-text-stroke:1.1px rgba(23,23,26,.28);text-align:center;user-select:none}
+.foot-big .fill{color:var(--red);-webkit-text-stroke:0;font-style:italic;font-weight:700}
 .foot-row{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:36px;font-family:var(--mono);font-size:.72rem;color:var(--dim)}
 .foot-row b{color:var(--mut)}
-#toast{position:fixed;bottom:26px;left:50%;transform:translateX(-50%) translateY(14px);background:var(--black);color:#fff;font-family:var(--mono);font-size:.8rem;font-weight:600;padding:13px 22px;border-radius:9px;opacity:0;pointer-events:none;transition:.3s;z-index:300;white-space:nowrap;max-width:92vw;box-shadow:0 14px 36px rgba(28,25,23,.25)}
+#toast{position:fixed;bottom:calc(26px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));left:50%;transform:translateX(-50%) translateY(14px);background:var(--black);color:#fff;font-family:var(--mono);font-size:.8rem;font-weight:600;padding:13px 22px;border-radius:9px;opacity:0;pointer-events:none;transition:.3s;z-index:300;white-space:nowrap;max-width:92vw;box-shadow:0 14px 36px rgba(23,23,26,.22)}
 #toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 
 /* ============ motion: subtle fades only ============ */
@@ -395,7 +403,7 @@ footer{border-top:1px solid var(--line);padding:50px 0 30px;margin-top:16px;back
         <div class="hero-tags">
           <span class="htag-chip">▸ Web AppSec</span>
           <span class="htag-chip">▸ Red Team Ops</span>
-          <span class="htag-chip">▸ HackTheBox</span>
+          <span class="htag-chip">▸ Kali Linux</span>
           <span class="htag-chip">▸ Authorized Use Only</span>
         </div>
       </div>
@@ -530,7 +538,7 @@ footer{border-top:1px solid var(--line);padding:50px 0 30px;margin-top:16px;back
         <div class="sec-kicker">03 — OPEN SOURCE</div>
         <h2>Organization Projects</h2>
       </div>
-      <p class="sec-note">// live from GitHub — organization mein naya repo bante hi yahan khud aa jayega</p>
+      <p class="sec-note">// live from GitHub — every new organization repo appears here automatically</p>
     </div>
     <div class="filter-bar reveal" role="group" aria-label="Filter projects by type">
       <button class="fbtn on" data-pfilter="all">All Projects</button>
@@ -542,7 +550,7 @@ footer{border-top:1px solid var(--line);padding:50px 0 30px;margin-top:16px;back
       <span class="s-dot" aria-hidden="true"></span>
       <span class="s-txt" id="syncStatus"><b>LIVE SYNC ON</b> — GitHub Organization: <b>@Ethical-Security-Organization</b></span>
       <button class="sync-btn" id="syncBtn" type="button">↻ Refresh Repos</button>
-      <span class="s-sub" id="syncSub">Organization mein jo bhi naya repo banega, woh page refresh karte hi yahan khud-ba-khud aa jayega — portfolio dobara edit nahi karna padega.</span>
+      <span class="s-sub" id="syncSub">Every new repository created in the organization appears here automatically on refresh — the portfolio never needs editing by hand.</span>
     </div>
     <div class="proj-list reveal" id="projList">
       <a class="prow" data-pcat="python" href="https://github.com/Ethical-Security-Organization/AegisX" target="_blank" rel="noopener">
@@ -646,24 +654,32 @@ footer{border-top:1px solid var(--line);padding:50px 0 30px;margin-top:16px;back
       <p class="sec-note">// free training by Ethical Security — learn by doing real security work</p>
     </div>
     <div class="intern-card reveal reveal-zoom">
-      <span class="intern-badge"><span class="dot"></span> APPLICATIONS OPEN — FREE FOR EVERYONE</span>
-      <h3>Free Internship Program — <span class="redx">2 Months, With Certificate</span></h3>
-      <p>Join the <b>Ethical Security Internship</b> — a free, hands-on 8-week program in ethical hacking and cybersecurity. Work through practical tasks week by week, build real Red Team skills, and earn your <b>official Ethical Security certificate</b> on successful completion.</p>
+      <span class="intern-badge"><span class="dot"></span> BATCH 01 — APPLICATIONS OPEN · 100% FREE</span>
+      <h3>Free Internship Program — <span class="redx">Batch 01, With Certificate</span></h3>
+      <p>Join the <b>Ethical Security Internship, Batch 01</b> — a free, hands-on 2-month (8-week) program in ethical hacking and cybersecurity. Live classes run <b>every Monday &amp; Tuesday on Google Meet</b>, with project work on the other days. Interns who complete the final project receive the <b>official Ethical Security certificate on 1 March 2027</b>.</p>
       <div class="intern-meta">
-        <div class="im"><div class="iv redx">FREE</div><div class="il">No Fees — Ever</div></div>
-        <div class="im"><div class="iv">2 Months</div><div class="il">8-Week Roadmap</div></div>
-        <div class="im"><div class="iv">Certificate</div><div class="il">On Completion</div></div>
-        <div class="im"><div class="iv">Practical</div><div class="il">Tasks &amp; Final Project</div></div>
+        <div class="im"><div class="iv redx">100% FREE</div><div class="il">No Fees — Ever</div></div>
+        <div class="im"><div class="iv">2 Months</div><div class="il">8-Week Program</div></div>
+        <div class="im"><div class="iv">1 Jan 2027</div><div class="il">First Class</div></div>
+        <div class="im"><div class="iv">30 Dec 2026</div><div class="il">Registration Closes</div></div>
+      </div>
+      <div class="intern-shifts">
+        <div class="sh"><div class="sn">Shift 1 · Morning</div><div class="st">10:00 AM – 12:00 PM</div><div class="sd">PKT</div></div>
+        <div class="sh"><div class="sn">Shift 2 · Afternoon</div><div class="st">3:00 PM – 5:00 PM</div><div class="sd">PKT</div></div>
+        <div class="sh"><div class="sn">Shift 3 · Evening</div><div class="st">7:00 PM – 9:00 PM</div><div class="sd">PKT</div></div>
+        <div class="sh"><div class="sn">Shift 4 · Night</div><div class="st">9:00 PM – 11:00 PM</div><div class="sd">PKT</div></div>
       </div>
       <div class="intern-topics">
-        <span class="htag-chip">▸ Weeks 1–2 · Foundations &amp; Web App Security</span>
-        <span class="htag-chip">▸ Weeks 3–4 · Pen Testing &amp; Vulnerability Assessment</span>
-        <span class="htag-chip">▸ Weeks 5–6 · Red Team Ops &amp; OSINT</span>
-        <span class="htag-chip">▸ Weeks 7–8 · Practical Tasks &amp; Final Project</span>
+        <span class="htag-chip">▸ Kali Linux</span>
+        <span class="htag-chip">▸ WiFi Hacking</span>
+        <span class="htag-chip">▸ Web Security</span>
+        <span class="htag-chip">▸ Red Team Practice</span>
       </div>
+      <p class="intern-note">Four flexible shifts — pick whichever suits you. <b>Certificate issued 1 March 2027</b> to interns who complete the final project, verifiable online by Certificate ID.</p>
       <div class="intern-cta">
         <a class="btn solid" href="https://ethical-security-support.github.io/ethical-security-internship/" target="_blank" rel="noopener">Visit Internship Website ↗</a>
         <a class="btn ghost" href="https://ethical-security-support.github.io/ethical-security-internship/" target="_blank" rel="noopener">Apply Now ↗</a>
+        <a class="btn ghost" href="https://ethical-security-support.github.io/ethical-security-verification/" target="_blank" rel="noopener">Verify a Certificate ↗</a>
       </div>
     </div>
   </div>
@@ -743,9 +759,9 @@ footer{border-top:1px solid var(--line);padding:50px 0 30px;margin-top:16px;back
       <h2>Let's Secure<br />Something Together</h2>
       <p>Found a vulnerability, want a security review, or just want to talk shop about CTFs and tooling? My inbox is open — for authorized, ethical work only.</p>
       <div class="email-row">
-        <span class="email-chip">Ethical Security — Official Inbox</span>
+        <span class="email-chip">ethicalsecurityinternship@gmail.com</span>
         <button class="copy-btn" id="copyEmail" type="button">Copy Email</button>
-        <a class="mail-btn" href="mailto:kiracyberlast@gmail.com">Send Email →</a>
+        <a class="mail-btn" href="mailto:ethicalsecurityinternship@gmail.com">Send Email →</a>
       </div>
     </div>
     <div class="link-grid">
@@ -763,7 +779,11 @@ footer{border-top:1px solid var(--line);padding:50px 0 30px;margin-top:16px;back
       </a>
       <a class="lcard reveal" href="https://ethical-security-support.github.io/ethical-security-internship/" target="_blank" rel="noopener">
         <span class="li"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-3.5"/><line x1="22" y1="10" x2="22" y2="16"/></svg></span>
-        <span class="lt"><b>Free Internship Program</b><span>2 months · with certificate</span></span><span class="go">↗</span>
+        <span class="lt"><b>Free Internship Program</b><span>Batch 01 · 2 months · certificate</span></span><span class="go">↗</span>
+      </a>
+      <a class="lcard reveal" href="https://ethical-security-support.github.io/ethical-security-verification/" target="_blank" rel="noopener">
+        <span class="li"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="M9 11.5l2 2 4-4.5"/></svg></span>
+        <span class="lt"><b>Certificate Verification</b><span>Verify by Certificate ID</span></span><span class="go">↗</span>
       </a>
     </div>
   </div>
@@ -778,7 +798,7 @@ footer{border-top:1px solid var(--line);padding:50px 0 30px;margin-top:16px;back
       <span>© 2026 <b>Ethical Security</b> — Red Team Operations</span>
       <span>Think like an attacker. <b>Build stronger defenses.</b></span>
       <span>Educational &amp; authorized use only</span>
-      <a href="#home" style="color:var(--red);font-weight:600;display:inline-flex;align-items:center;min-height:40px;padding:6px 4px">↑ Back to top</a>
+      <a href="#home" style="color:var(--red);font-weight:600;display:inline-flex;align-items:center;min-height:44px;padding:6px 4px">↑ Back to top</a>
     </div>
   </div>
 </footer>
@@ -941,7 +961,7 @@ footer{border-top:1px solid var(--line);padding:50px 0 30px;margin-top:16px;back
     if (!repos.length){
       var empty = document.createElement("div");
       empty.className = "proj-empty";
-      empty.textContent = "No public repositories yet — pehla repo bante hi yahan aa jayega.";
+      empty.textContent = "No public repositories yet — the first repo will appear here as soon as it is created.";
       projList.appendChild(empty);
       return;
     }
@@ -957,7 +977,7 @@ footer{border-top:1px solid var(--line);padding:50px 0 30px;margin-top:16px;back
       if (i === 0){ var ft = document.createElement("span"); ft.className = "feat-tag"; ft.textContent = "LATEST"; h3.appendChild(document.createTextNode(" ")); h3.appendChild(ft); }
       if (isNewRepo(r)){ var nb = document.createElement("span"); nb.className = "new-badge"; nb.textContent = "NEW"; h3.appendChild(document.createTextNode(" ")); h3.appendChild(nb); }
       var desc = document.createElement("p");
-      desc.textContent = r.description || "No description yet — GitHub par ja kar dekhein.";
+      desc.textContent = r.description || "No description yet — open it on GitHub to explore.";
       var tags = document.createElement("span"); tags.className = "p-tags";
       var topicStr = (r.topics && r.topics.length) ? r.topics.slice(0, 3).join(" // ") : (r.language ? r.language.toLowerCase() : "repository");
       tags.textContent = ">_ " + topicStr;
@@ -987,21 +1007,21 @@ footer{border-top:1px solid var(--line);padding:50px 0 30px;margin-top:16px;back
   function syncRepos(){
     if (!window.fetch || !projList) return;
     if (syncBtn){ syncBtn.disabled = true; syncBtn.textContent = "↻ Syncing…"; }
-    if (syncStatus) syncStatus.innerHTML = "<b>SYNCING…</b> — GitHub se latest repos la raha hai";
+    if (syncStatus) syncStatus.innerHTML = "<b>SYNCING…</b> — fetching the latest repos from GitHub";
     fetch(ORG_API, {headers: {"Accept": "application/vnd.github+json"}})
       .then(function(res){ if (!res.ok) throw new Error("GitHub " + res.status); return res.json(); })
       .then(function(data){
         if (!Array.isArray(data)) throw new Error("bad data");
         renderRepos(data);
         var now = new Date().toLocaleTimeString("en-GB", {hour: "2-digit", minute: "2-digit"});
-        if (syncStatus) syncStatus.innerHTML = "<b>LIVE SYNC ON</b> — <b>" + data.length + " repos</b> mile · Organization: <b>@Ethical-Security-Organization</b>";
-        if (syncSub) syncSub.textContent = "Last synced: " + now + " — naya repo GitHub par banayein, page refresh karein, woh yahan khud aa jayega.";
+        if (syncStatus) syncStatus.innerHTML = "<b>LIVE SYNC ON</b> — <b>" + data.length + " repos</b> found · Organization: <b>@Ethical-Security-Organization</b>";
+        if (syncSub) syncSub.textContent = "Last synced: " + now + " — create a new repo on GitHub, refresh this page, and it appears here automatically.";
         if (syncBtn){ syncBtn.disabled = false; syncBtn.textContent = "↻ Refresh Repos"; }
       })
       .catch(function(){
-        if (syncStatus) syncStatus.innerHTML = "<b>SAVED LIST</b> — abhi GitHub se rabta nahi hua, neeche saved repos dikh rahe hain";
-        if (syncSub) syncSub.textContent = "Internet/GitHub theek hote hi Refresh dabayein — naye repos khud aa jayenge.";
-        if (syncBtn){ syncBtn.disabled = false; syncBtn.textContent = "↻ Dobara Koshish"; }
+        if (syncStatus) syncStatus.innerHTML = "<b>SAVED LIST</b> — GitHub could not be reached just now, showing the saved repositories below";
+        if (syncSub) syncSub.textContent = "Once the connection is back, press Refresh — new repos will load automatically.";
+        if (syncBtn){ syncBtn.disabled = false; syncBtn.textContent = "↻ Try Again"; }
       });
   }
   if (syncBtn) syncBtn.addEventListener("click", syncRepos);
@@ -1027,7 +1047,7 @@ footer{border-top:1px solid var(--line);padding:50px 0 30px;margin-top:16px;back
 
   /* ---------- copy email ---------- */
   document.getElementById("copyEmail").addEventListener("click", function(){
-    var email = "kiracyberlast@gmail.com";
+    var email = "ethicalsecurityinternship@gmail.com";
     function done(){ showToast("✓ Email copied to clipboard"); }
     if (navigator.clipboard && navigator.clipboard.writeText){
       navigator.clipboard.writeText(email).then(done, function(){ fallback(); });
@@ -1061,8 +1081,8 @@ footer{border-top:1px solid var(--line);padding:50px 0 30px;margin-top:16px;back
     help: "Available commands:\n  <span class='w'>whoami</span>    — who is Ethical Security?\n  <span class='w'>skills</span>    — security domains &amp; tools\n  <span class='w'>projects</span>  — featured open-source work\n  <span class='w'>repos</span>     — live organization repositories\n  <span class='w'>contact</span>   — how to reach me\n  <span class='w'>principles</span> — the rules I work by\n  <span class='w'>clear</span>     — wipe the terminal",
     whoami: "<span class='g'>Ethical Security</span> — Ethical Hacker | Security Researcher | Bug Bounty Hunter\nSpecialization: Web Application Security &amp; Penetration Testing\nFocus: Red Team Operations, Vulnerability Assessment, Open-Source Tools &amp; CTFs",
     skills: "WEB &amp; APPSEC .... Burp Suite Pro, OWASP ZAP, SQLmap, FFUF\nNETWORK ......... Nmap, Wireshark, Responder, Bettercap\nEXPLOITATION .... Metasploit, BloodHound, Mimikatz, Hashcat\nANALYSIS ........ Ghidra, Nessus, Splunk, Wazuh",
-    projects: "Organization ke saare projects live GitHub se aate hain — type <span class='w'>repos</span> for the live list.\n<span class='g'>→ ya neeche Projects section dekhein — naya repo khud wahan aa jata hai.</span>",
-    contact: "EMAIL .... Ethical Security — official inbox (use Copy Email in the Contact section)\nGITHUB ... github.com/ethical-security-support\nORG ...... github.com/ethical-security-organization\nINSTAGRAM  instagram.com/ethicalsecuritytoolsupport\nINTERNSHIP  ethical-security-support.github.io/ethical-security-internship — free, 2 months, with certificate",
+    projects: "All organization projects sync live from GitHub — type <span class='w'>repos</span> for the live list.\n<span class='g'>→ or scroll to the Projects section — new repos appear there automatically.</span>",
+    contact: "EMAIL .... ethicalsecurityinternship@gmail.com\nGITHUB ... github.com/ethical-security-support\nORG ...... github.com/ethical-security-organization\nINSTAGRAM  instagram.com/ethicalsecuritytoolsupport\nINTERNSHIP  ethical-security-support.github.io/ethical-security-internship — Batch 01, free, 2 months, with certificate\nVERIFY ... ethical-security-support.github.io/ethical-security-verification",
     principles: "01  RESPONSIBLE DISCLOSURE — report it, don't exploit it.\n02  DEFENSIVE MINDSET — offense knowledge builds defense.\n03  ETHICAL AUTHORIZATION — no permission, no testing. Ever.",
     sudo: "nice try. <span class='g'>permission denied</span> — everything here is authorized &amp; educational only. 🛡",
     ls: "about.txt  arsenal/  projects/  principles.txt  contact.txt",
@@ -1078,7 +1098,7 @@ footer{border-top:1px solid var(--line);padding:50px 0 30px;margin-top:16px;back
         var lines = liveRepos.map(function(r, i){ return String(i + 1).padStart(2, "0") + "  " + esc(r.name) + " — ★ " + r.stargazers_count + (r.language ? " (" + esc(r.language) + ")" : ""); }).join("\n");
         printOut("<span class='g'>@Ethical-Security-Organization — " + liveRepos.length + " live repos:</span>\n" + lines);
       } else {
-        printOut("Live list abhi load nahi hui — Projects section mein saved list dekhein, ya thodi der baad dobara <span class='w'>repos</span> likhein.");
+        printOut("The live list has not loaded yet — see the saved list in the Projects section, or type <span class='w'>repos</span> again in a moment.");
       }
       termBody.scrollTop = termBody.scrollHeight;
       return;
