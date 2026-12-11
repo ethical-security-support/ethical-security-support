@@ -1,8 +1,15 @@
-![Ethical Security Banner](./logo.png)
+<div align="center">
+
+<img src="./logo.png" width="100%" alt="Ethical Security Banner">
 
 # Hi there, I'm Ethical 👋
 
 ### 🛡️ Ethical Hacker | Security Researcher | Bug Bounty Hunter
+### Founder & C.E.O — Ethical Security
+
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Georgia&size=24&duration=3000&pause=800&color=8B0000&center=true&vCenter=true&width=700&lines=Think+like+an+attacker.;Build+stronger+defenses.;Ethical+Security+Internship+Batch+01+—+100%25+FREE)
+
+</div>
 
 Welcome to my GitHub profile! I am passionate about cybersecurity, finding vulnerabilities, and making the digital world a safer place.
 
@@ -43,7 +50,7 @@ Welcome to my GitHub profile! I am passionate about cybersecurity, finding vulne
 - 🐙 **GitHub:** [Ethical Security](https://github.com/ethical-tool)
 - 📧 **Email:** ethicalsecurityinternship@gmail.com
 - 📲 **WhatsApp:** [+92 302 0498603](https://wa.me/923020498603)
-- 🅾 **Instagram:** [Ethical Security](https://www.instagram.com/ethicalsecuritytoolsupport)
+- 📸 **Instagram:** [Ethical Security](https://www.instagram.com/ethicalsecuritytoolsupport)
 - 📝 **Blogger:** [Ethical Security](https://ethical-tool.blogspot.com)
 
 ---
@@ -53,6 +60,6 @@ Welcome to my GitHub profile! I am passionate about cybersecurity, finding vulne
 ## ⚖️ Ethical Commitment & Disclaimer
 
 > **⚠️ Educational & Authorized Use Only**
-> All security research, tools, and demonstrations shared in this repository are strictly intended for **educational purposes** and **authorized security testing**.
+> All security research, tools, and demonstrations shared here are strictly intended for **educational purposes** and **authorized security testing**.
 
 </div>
